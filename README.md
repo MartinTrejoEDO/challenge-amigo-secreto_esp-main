@@ -22,8 +22,9 @@ O por que no? con compañeros de trabajo.
 
  # INSTRUCCIONES DE USO
 
- 1- Ingresa el nombre de tus amigos/as en el campo de texto.
+ 1- Ingresa el nombre de tus amigos/as en el campo de texto
 
+![Image_Alt](https://github.com/MartinTrejoEDO/challenge-amigo-secreto_esp-main/blob/master/Ingresa_Nombre.png)
  
  2- Has click en el botón "añadir" para agregar el nombre de tus amigos/as a la lista.
  3- Repite hasta agregar a todos tus amigos/as.
